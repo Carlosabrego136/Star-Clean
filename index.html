@@ -333,6 +333,141 @@
       margin: 0 0 22px
     }
 
+    /* RELLENO BANNER */
+    .relleno-banner {
+      position: relative;
+      height: 420px;
+      overflow: hidden
+    }
+
+    .relleno-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      filter: brightness(.55)
+    }
+
+    .relleno-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 0 8%
+    }
+
+    .relleno-content {
+      max-width: 560px
+    }
+
+    .relleno-badge {
+      display: inline-block;
+      background: var(--aqua);
+      color: var(--blue);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: .7rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      padding: 5px 16px;
+      border-radius: 20px;
+      margin-bottom: 16px
+    }
+
+    .relleno-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 14px;
+      text-shadow: 0 2px 20px rgba(0, 0, 0, .4)
+    }
+
+    .relleno-title span {
+      color: var(--aqua)
+    }
+
+    .relleno-desc {
+      color: rgba(255, 255, 255, .82);
+      font-size: .95rem;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      max-width: 440px
+    }
+
+    .relleno-btn {
+      display: inline-flex
+    }
+
+    /* BA FULL CARDS */
+    .ba-full-card {
+      background: #fff;
+      border-radius: var(--r);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform .3s
+    }
+
+    .ba-full-card:hover {
+      transform: translateY(-4px)
+    }
+
+    .ba-full-label {
+      background: linear-gradient(90deg, var(--blue), var(--blue2));
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: .88rem;
+      padding: 10px 18px;
+      letter-spacing: .5px
+    }
+
+    .ba-full-img {
+      width: 100%;
+      display: block;
+      max-height: 380px;
+      object-fit: contain;
+      background: #f5f5f5
+    }
+
+    .ba-full-footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 12px 18px;
+      flex-wrap: wrap;
+      background: #fafafa;
+      border-top: 1px solid rgba(0, 0, 0, .06)
+    }
+
+    .ba-tag {
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-weight: 700;
+      font-size: .8rem
+    }
+
+    .ba-tag.red {
+      background: #fdecea;
+      color: #c62828
+    }
+
+    .ba-tag.green {
+      background: #e8f5e9;
+      color: #2e7d32
+    }
+
+    .ba-arrow {
+      font-size: 1.3rem;
+      color: var(--blue2);
+      font-weight: 900
+    }
+
+    /* OLD grid kept for compatibility */
     .ba-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -1127,40 +1262,74 @@
     </div>
   </div>
 
+  <!-- BANNER RELLENO -->
+  <div class="relleno-banner">
+    <img src="assets/relleno.jpg" alt="Técnico Star Clean en acción" class="relleno-img">
+    <div class="relleno-overlay">
+      <div class="relleno-content">
+        <div class="relleno-badge">TÉCNICA AMERICANA</div>
+        <h2 class="relleno-title">Sistema de Extracción<br><span>Profunda</span></h2>
+        <p class="relleno-desc">Equipos profesionales de alta presión que eliminan suciedad, bacterias y malos olores
+          desde adentro de tus muebles.</p>
+        <a class="btn-wa relleno-btn" href="https://wa.me/525546264469?text=Hola%20Star%20Clean!%20Quiero%20cotizar"
+          target="_blank">💬 Quiero mi cotización</a>
+      </div>
+    </div>
+  </div>
+
   <!-- ANTES Y DESPUES -->
   <section>
     <button class="sec-header" onclick="tog(this)" aria-expanded="true">
-    <div class="sec-title-wrap"><span class="sec-icon">✨</span><span class="sec-title">Antes &amp; <span>Después</span></span></div>
+    <div class="sec-title-wrap"><span class="sec-icon">✨</span><span class="sec-title">Antes &amp; <span>Después</span> — Resultados Reales</span></div>
     <span class="arr">▼</span>
   </button>
     <div class="sec-body open">
       <div class="dv"></div>
-      <div class="ba-grid">
-        <div class="ba-card">
-          <img class="ba-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Dirty_sofa.jpg/640px-Dirty_sofa.jpg" alt="Sofá sucio" onerror="this.style.background='linear-gradient(160deg,#5d4037,#4e342e)';this.style.minHeight='195px'">
-          <div class="ba-lbl lbl-b">🔴 ANTES — Sala con manchas y suciedad</div>
-        </div>
-        <div class="ba-card">
-          <img class="ba-img" src="https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Sofá limpio" onerror="this.style.background='linear-gradient(160deg,#e3f2fd,#bbdefb)';this.style.minHeight='195px'">
-          <div class="ba-lbl lbl-a">🟢 DESPUÉS — Sala restaurada con técnica americana</div>
-        </div>
-        <div class="ba-card">
-          <img class="ba-img" src="https://www.bane-clene.com/images/before-very-dirty.jpg" alt="Alfombra sucia" onerror="this.style.background='linear-gradient(180deg,#795548,#4e342e)';this.style.minHeight='195px'">
-          <div class="ba-lbl lbl-b">🔴 ANTES — Alfombra con suciedad profunda</div>
-        </div>
-        <div class="ba-card">
-          <img class="ba-img" src="https://www.bane-clene.com/images/after-very-dirty.jpg" alt="Alfombra limpia" onerror="this.style.background='linear-gradient(180deg,#e8f5e9,#a5d6a7)';this.style.minHeight='195px'">
-          <div class="ba-lbl lbl-a">🟢 DESPUÉS — Alfombra como nueva</div>
-        </div>
-        <div class="ba-card">
-          <img class="ba-img" src="https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Auto sucio interior" onerror="this.style.background='linear-gradient(135deg,#546e7a,#263238)';this.style.minHeight='195px'">
-          <div class="ba-lbl lbl-b">🔴 ANTES — Vestidura de auto sucia</div>
-        </div>
-        <div class="ba-card">
-          <img class="ba-img" src="https://images.pexels.com/photos/12977344/pexels-photo-12977344.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Auto limpio interior" onerror="this.style.background='linear-gradient(135deg,#e1f5fe,#81d4fa)';this.style.minHeight='195px'">
-          <div class="ba-lbl lbl-a">🟢 DESPUÉS — Vestidura completamente restaurada</div>
+
+      <!-- SALA 1 — imagen que ya tiene ANTES/DESPUÉS dentro -->
+      <div class="ba-full-card">
+        <div class="ba-full-label">🛋️ Sala de Tela</div>
+        <img src="assets/sala.png" alt="Antes y después sala de tela Star Clean" class="ba-full-img">
+        <div class="ba-full-footer">
+          <span class="ba-tag red">🔴 Manchas incrustadas</span>
+          <span class="ba-arrow">→</span>
+          <span class="ba-tag green">🟢 Completamente restaurada</span>
         </div>
       </div>
+
+      <!-- SALA 2 — imagen vertical antes/después -->
+      <div class="ba-full-card" style="margin-top:18px">
+        <div class="ba-full-label">🛋️ Sala de Tela — Caso 2</div>
+        <img src="assets/sala2.png" alt="Antes y después sala Star Clean caso 2" class="ba-full-img">
+        <div class="ba-full-footer">
+          <span class="ba-tag red">🔴 Suciedad profunda</span>
+          <span class="ba-arrow">→</span>
+          <span class="ba-tag green">🟢 Limpia como nueva</span>
+        </div>
+      </div>
+
+      <!-- ALFOMBRA -->
+      <div class="ba-full-card" style="margin-top:18px">
+        <div class="ba-full-label">🏠 Alfombra</div>
+        <img src="assets/alfombra.png" alt="Antes y después alfombra Star Clean" class="ba-full-img">
+        <div class="ba-full-footer">
+          <span class="ba-tag red">🔴 Alfombra muy sucia</span>
+          <span class="ba-arrow">→</span>
+          <span class="ba-tag green">🟢 Extracción profunda</span>
+        </div>
+      </div>
+
+      <!-- COCHE -->
+      <div class="ba-full-card" style="margin-top:18px">
+        <div class="ba-full-label">🚗 Vestidura de Auto</div>
+        <img src="assets/coche.jpg" alt="Antes y después vestidura auto Star Clean" class="ba-full-img">
+        <div class="ba-full-footer">
+          <span class="ba-tag red">🔴 Manchas y suciedad</span>
+          <span class="ba-arrow">→</span>
+          <span class="ba-tag green">🟢 Interior impecable</span>
+        </div>
+      </div>
+
     </div>
   </section>
 
